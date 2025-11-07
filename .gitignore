@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# UV virtual environment
+.venv/
+venv/
+
+# AWS
+.aws/
+*.pem
+
+# Environment
+.env
+
+# Data (local only)
+data/raw/*
+data/processed/*
+data/features/*
+*.csv
+*.parquet
+
+# Models
+models/
+*.pkl
+*.h5
+*.joblib
+
+# MLflow
+mlruns/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Keep directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/features/.gitkeep
+
+# UV
+uv.lock
